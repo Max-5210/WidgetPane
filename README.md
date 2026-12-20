@@ -27,7 +27,7 @@ WidgetPane brings features typically locked behind paid subscriptions on other m
 
 | 32 Built-in Widgets & Controls | Desktop Grid Inspector | Custom JSON Widget Builder |
 | :---: | :---: | :---: |
-| ![Widget Gallery](https://github.com/user-attachments/assets/304317a2-cc51-4b92-994b-d317d862a320) | ![Desktop Canvas](https://github.com/user-attachments/assets/71e8ac29-1f97-40c2-8753-f6ca7821d9f6) | ![Custom JSON Studio](https://github.com/user-attachments/assets/27e78ffb-bb59-431f-9106-5253648e5826) |
+| ![Widget Gallery](https://github.com/user-attachments/assets/71e8ac29-1f97-40c2-8753-f6ca7821d9f6) | ![Desktop Canvas](https://github.com/user-attachments/assets/304317a2-cc51-4b92-994b-d317d862a320) | ![Custom JSON Studio](https://github.com/user-attachments/assets/27e78ffb-bb59-431f-9106-5253648e5826) |
 
 ## Features
 
