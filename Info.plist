@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleExecutable</key>
+    <string>WidgetPane</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.widgetpane.app</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>WidgetPane</string>
+    <key>CFBundleDisplayName</key>
+    <string>WidgetPane</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>2.1</string>
+    <key>CFBundleVersion</key>
+    <string>3</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSSupportsAutomaticTermination</key>
+    <false/>
+    <key>NSSupportsSuddenTermination</key>
+    <false/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>WidgetPane uses Screen &amp; System Audio capture to power the real-time music visualizer on your desktop widgets.</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>WidgetPane uses your location to fetch live local weather forecasts for your Weather widgets.</string>
+    <key>NSLocationUsageDescription</key>
+    <string>WidgetPane uses your location to fetch live local weather forecasts for your Weather widgets.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>WidgetPane reads your upcoming calendar events to display your schedule and countdown targets in desktop widgets.</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>WidgetPane reads your upcoming calendar events to display your schedule and countdown targets in desktop widgets.</string>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>WidgetPane reads your reminders to display tasks in desktop widgets.</string>
+    <key>NSRemindersUsageDescription</key>
+    <string>WidgetPane reads your reminders to display tasks in desktop widgets.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>WidgetPane uses System Events and media app automation to read upcoming tracks and perform quick widget actions.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>WidgetPane checks Bluetooth power state and connected devices for your System Controls desktop widgets.</string>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <false/>
+    </dict>
+</dict>
+</plist>
